@@ -1,0 +1,17 @@
+[
+  {
+    "username": "test",
+    "password": "123456",
+    "expect": "正在热映"
+  },
+  {
+    "username": "test",
+    "password": "1234",
+    "expect": "错误"
+  },
+  {
+    "username": "test",
+    "password": "",
+    "expect": "为空"
+  }
+]

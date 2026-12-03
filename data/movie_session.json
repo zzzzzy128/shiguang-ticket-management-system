@@ -1,0 +1,42 @@
+[
+    {
+        "movie": "叶问4：完结篇",
+        "first_date": "1",
+        "cinema": "成龙影城",
+        "seat_cinema": "成龙影城",
+        "second_date": "1",
+        "session_time": "18:00",
+        "hall": "1号厅",
+        "expect": "选择座位"
+    },
+    {
+        "movie": "叶问4：完结篇",
+        "first_date": "1",
+        "cinema": "万达影城",
+        "seat_cinema": "万达影城",
+        "second_date": "1",
+        "session_time": "18:00",
+        "hall": "2号厅",
+        "expect": "选择座位"
+    },
+    {
+        "movie": "叶问4：完结篇",
+        "first_date": "1",
+        "cinema": "万达影城",
+        "seat_cinema": "万达影城",
+        "second_date": "1",
+        "session_time": "17:00",
+        "hall": "3号厅",
+        "expect": "选择座位"
+    },
+    {
+        "movie": "宠爱",
+        "first_date": "0",
+        "cinema": "大地影院",
+        "seat_cinema": "大地影院",
+        "second_date": "0",
+        "session_time": "23:00",
+        "hall": "一号厅",
+        "expect": "选择座位"
+    }
+]

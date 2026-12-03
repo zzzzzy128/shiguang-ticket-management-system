@@ -1,0 +1,52 @@
+[
+    {
+        "seats": [
+            {"row": 1, "seat": 3, "expect": "selected"},
+            {"row": 1, "seat": 5, "expect": "selected"}
+        ]
+    },
+    {
+        "seats": [
+            {"row": 2, "seat": 3, "expect": "selected"},
+            {"row": 2, "seat": 4, "expect": "selected"}
+        ]
+    },
+    {
+        "seats": [
+            {"row": 1, "seat": 1, "expect": "sold"},
+            {"row": 1, "seat": 5, "expect": "selected"}
+        ]
+    },
+    {
+        "seats": [
+            {"row": 1, "seat": 1, "expect": "sold"},
+            {"row": 1, "seat": 2, "expect": "sold"}
+        ]
+    },
+    {
+        "seats": [
+            {"row": 3, "seat": 4, "expect": "selected"},
+            {"row": 3, "seat": 4, "expect": "selected"}
+        ]
+    },
+    {
+        "seats": [
+            {"row": 3, "seat": 5, "expect": "selected"}
+        ]
+    },
+    {
+        "seats": []
+    },
+    {
+        "seats": [
+            {"row": 1, "seat": 1, "expect": "sold"},
+            {"row": 1, "seat": 1, "expect": "sold"}
+        ]
+    },
+    {
+        "seats": [
+            {"row": 3, "seat": 6, "expect": "selected"},
+            {"row": 3, "seat": 6, "expect": "selected"}
+        ]
+    }
+]

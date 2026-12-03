@@ -1,0 +1,16 @@
+[
+    {
+        "seats": [
+            {
+                "row": 1,
+                "seat": 6,
+                "expect": "selectable"
+            },
+            {
+                "row": 1,
+                "seat": 1,
+                "expect": "sold"
+            }
+        ]
+    }
+]

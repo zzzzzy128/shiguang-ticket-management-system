@@ -1,0 +1,40 @@
+[
+    {
+        "seats": [
+            {"row": 4, "seat": 5}
+        ],
+        "expect": "购票成功"
+    },
+    {
+        "seats": [
+            {"row": 4, "seat": 6},
+            {"row": 5, "seat": 5}
+        ],
+        "expect": "购票成功"
+    },
+    {
+        "seats": [
+            {"row": 1, "seat": 1},
+            {"row": 5, "seat": 6}
+        ],
+        "expect": "购票成功"
+    },
+    {
+        "seats": [
+            {"row": 1, "seat": 1},
+            {"row": 1, "seat": 2}
+        ],
+        "expect": "disable"
+    },
+    {
+        "seats": [],
+        "expect": "disable"
+    },
+    {
+        "seats": [
+            {"row": 5, "seat": 7},
+            {"row": 5, "seat": 7}
+        ],
+        "expect": "购票成功"
+    }
+]
